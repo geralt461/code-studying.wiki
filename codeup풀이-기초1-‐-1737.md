@@ -48,4 +48,4 @@ ex) opinion = "\"mintchocolate is delicious.\" he said.
 -> "mintchocolate is delicious." he said.
 
 
-이를 응용하여 \', \", \\ 등으로 ', ", \ 자체를 무사히 출력할 수 있다.
+이를 응용하여 \', \", \\ 등으로 ', ", \ 를 무사히 출력할 수 있다.
