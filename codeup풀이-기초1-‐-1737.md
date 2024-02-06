@@ -1,4 +1,5 @@
 **1731 : 특수 서식 문자 출력하기**
+
 시간 제한: 1 Sec  메모리 제한: 128 MB
 제출: 8894  해결: 4034
 
@@ -8,6 +9,7 @@ special characters
 [\n,\",\\] is very important.
 
 **출력**
+
 해당 문장을 출력한다.
 
 역 슬래시(＼) 는 원(₩) 기호는 같습니다.
@@ -17,10 +19,12 @@ special characters
 즉, 출력되는 문장의 역슬래시 자리에 원 기호를 사용하시면 됩니다.
 
 **출력 예시**
+
 special characters
 [\n,\",\\] is very important.
 
 **해답**
+
 print("[\\n,\\\",\\\] is very important.")
 
 이 문제에서는 다음 내용을 얻어갈 수 있다.
