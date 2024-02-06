@@ -25,6 +25,7 @@ special characters
 
 **해답**
 
+print("special characters")
 print("[\\n,\\\",\\\] is very important.")
 
 
