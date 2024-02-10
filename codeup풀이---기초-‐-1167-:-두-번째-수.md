@@ -31,25 +31,25 @@
 
 해답1.
 
-a, b, c = map(int, input().split(" "))
+    a, b, c = map(int, input().split(" "))
 
-if (-1 <=b / a <= 1) and (-1 <= c / a <= 1):
+    if (-1 <=b / a <= 1) and (-1 <= c / a <= 1):
 
-    mid = max(b, c)
+        mid = max(b, c)
 
-    print(mid)
+        print(mid)
 
-elif (-1 <= a / b <= 1) and (-1 <= c / b <= 1):
+    elif (-1 <= a / b <= 1) and (-1 <= c / b <= 1):
 
-    mid = max(a, c)
+        mid = max(a, c)
 
-    print(mid)
+        print(mid)
 
-elif (-1 <= b / c <= 1) and (-1 <= a / c <= 1):
+    elif (-1 <= b / c <= 1) and (-1 <= a / c <= 1):
 
-    mid = max(a, b)
+        mid = max(a, b)
 
-    print(mid)
+        print(mid)
 
 
 ->> if를 사용하여 문제를 풀기는 했지만 뭔가 아쉽다. 더 아름다운 풀이가 있을 것 같은데....
@@ -57,13 +57,13 @@ elif (-1 <= b / c <= 1) and (-1 <= a / c <= 1):
 
 해답2. 
 
-a, b, c = map(int, input().split(" "))
+    a, b, c = map(int, input().split(" "))
 
-nums = [a, b, c]
+    nums = [a, b, c]
 
-nums.sort()
+    nums.sort()
 
-print(nums[1])
+    print(nums[1])
 
 
 ->> 정말 간단한 풀이. 리스트 함수 중, 내부 숫자 자료를 오름차순으로 배열시켜주는 .sort()를 사용하여 해결함.
